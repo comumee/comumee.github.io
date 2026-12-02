@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>ComuMee｜大切な人と、本音で話したい(試作 v49)</title>
+<title>ComuMee｜大切な人と、本音で話したい(試作 v50)</title>
 <meta name="description" content="会話も、恋愛も、ふたりの身体の触れ合いも。男女の違いや一人ひとりの感じ方を、一人で動画で学べるオンラインスクール ComuMee。(比較用の試作ページ)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -618,6 +618,20 @@
   .sv-num { font-size: 18px; font-weight: 900; color: var(--pink-text); white-space: nowrap; }
   .sv-num b { font: 600 38px/1 var(--en); margin: 0 4px; letter-spacing: 0; }
   .sv-text { font-size: 16px; font-weight: 700; color: var(--ink); }
+
+  /* 1-2 悩み(v50で追加。既存の色だけを使う) */
+  .pain { background: var(--stone); }
+  .pain-head { max-width: 760px; }
+  .pain-kicker { font-size: 13px; font-weight: 700; color: var(--pink-text); letter-spacing: .1em; margin-bottom: 14px; }
+  .pain-cols { display: grid; gap: 48px; margin-top: 48px; }
+  @media (min-width: 900px) { .pain-cols { grid-template-columns: 1fr 1fr; gap: 56px; } }
+  .pain-who { font-size: 15px; font-weight: 700; color: var(--main); letter-spacing: .08em; padding-bottom: 12px; border-bottom: 1px solid var(--main); }
+  .pain-item { padding: 28px 0; border-bottom: 1px solid var(--line); }
+  .pain-q { font-size: clamp(17px, 2vw, 20px); font-weight: 700; line-height: 1.85; padding-left: 14px; border-left: 3px solid var(--pink); }
+  .pain-in { margin-top: 12px; font-size: 15px; color: var(--ink-2); line-height: 1.9; }
+  .pain-msg { margin-top: 56px; text-align: center; }
+  .pain-msg-t { font-size: clamp(21px, 2.8vw, 28px); font-weight: 900; line-height: 1.7; letter-spacing: .05em; }
+  .pain-msg-s { margin: 14px auto 0; max-width: 34em; color: var(--ink-2); }
 </style>
 </head>
 <body>
@@ -655,6 +669,44 @@
           <a class="btn btn-main" href="#themes">学べる内容を見る<svg aria-hidden="true"><use href="#i-down"/></svg></a>
           <a class="text-link" href="#pricing">プランと料金<svg aria-hidden="true" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1-2 悩み(v50で追加) -->
+  <section class="sec pain" id="pain" aria-labelledby="pain-title">
+    <div class="wrap">
+      <div class="pain-head">
+        <p class="pain-kicker">誰にも言えない、心の奥の声</p>
+        <h2 class="h2" id="pain-title"><span class="ph">ひとりでいても、</span><span class="ph">ふたりでいても、</span><br><span class="ph">どこか寂しい。</span></h2>
+      </div>
+      <div class="pain-cols">
+        <div class="pain-col">
+          <p class="pain-who">いま、ひとりのあなたへ</p>
+          <div class="pain-item">
+            <p class="pain-q"><span class="ph">「マッチングアプリも、</span><span class="ph">結婚相談所も試した。</span><br><span class="ph">それでも、誰かと</span><span class="ph">深い関係になれる自分が、</span><span class="ph">想像できない。」</span></p>
+            <p class="pain-in"><span class="ph">恋愛経験が浅いことを、</span><span class="ph">いつの間にか</span><span class="ph">自分の欠点のように感じている。</span></p>
+          </div>
+          <div class="pain-item">
+            <p class="pain-q"><span class="ph">「仕事帰りにスーパーで、</span><span class="ph">ひとり分の買い物をする。</span><br><span class="ph">誰もいない部屋に帰ると、</span><span class="ph">ふと思う。</span><br><span class="ph">この先も、</span><span class="ph">ずっとひとりなのかな。」</span></p>
+            <p class="pain-in"><span class="ph">平気なふりをしていても、</span><span class="ph">その不安は、</span><span class="ph">夜になるたびに戻ってくる。</span></p>
+          </div>
+        </div>
+        <div class="pain-col">
+          <p class="pain-who">パートナーがいるあなたへ</p>
+          <div class="pain-item">
+            <p class="pain-q"><span class="ph">「隣にいるのに、</span><span class="ph">心はどこか遠い。</span><br><span class="ph">本当に、</span><span class="ph">この人でいいのかな。」</span></p>
+            <p class="pain-in"><span class="ph">けんかをしているわけではない。</span><span class="ph">それなのに、</span><span class="ph">心がつながっていない寂しさがある。</span></p>
+          </div>
+          <div class="pain-item">
+            <p class="pain-q"><span class="ph">「嫌いになったわけじゃない。</span><br><span class="ph">ただ、心も身体も、</span><span class="ph">もっと満たし合いたい。」</span></p>
+            <p class="pain-in"><span class="ph">でも、どう伝えたらいいのか</span><span class="ph">分からないまま、</span><span class="ph">今日も言葉をのみ込んでいる。</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="pain-msg">
+        <p class="pain-msg-t"><span class="ph">人との関わり方は、</span><span class="ph mk">才能ではなく、学べること。</span></p>
+        <p class="pain-msg-s"><span class="ph">ComuMeeは、大切な人と</span><span class="ph">心でつながるための関わり方を、</span><span class="ph">動画で学べるスクールです。</span></p>
       </div>
     </div>
   </section>
@@ -1040,7 +1092,7 @@
 </main>
 
 <footer class="footer">
-  <p>© ComuMee(比較・確認用の試作 v49)</p>
+  <p>© ComuMee(比較・確認用の試作 v50)</p>
   <p>写真:Pexels(代表の写真を除く)</p>
 </footer>
 
